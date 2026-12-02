@@ -1,6 +1,6 @@
 @font-face {
-  font-family: "Inter";
-  src: url("../fonts/Inter-Variable.woff2") format("woff2");
+  font-family: "Roboto";
+  src: url("../fonts/Roboto-Variable.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -108,13 +108,17 @@ mark {
 }
 
 a {
-  color: var(--color-primary);
+  color: var(--color-link);
   text-decoration: underline;
-  text-underline-offset: 0.15em;
+  text-decoration-color: var(--color-link-underline);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: text-decoration-thickness 0.1s;
 }
 
 a:hover {
-  color: var(--color-neutral-dark);
+  color: var(--color-link);
+  text-decoration-thickness: 2px;
 }
 
 ul,
@@ -193,6 +197,10 @@ body {
 }
 
 iconify-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
   width: 1em;
   height: 1em;
 }

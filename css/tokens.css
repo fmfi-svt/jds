@@ -2,7 +2,7 @@
   /* ── Typography ──────────────────────────────────── */
 
   --font-heading: "UK Sans", system-ui, sans-serif;
-  --font-body: "Inter", system-ui, sans-serif;
+  --font-body: "Roboto", system-ui, sans-serif;
   --font-mono: ui-monospace, "Cascadia Code", "Source Code Pro", monospace;
 
   --text-xs: 0.75rem;
@@ -37,7 +37,8 @@
   --color-brand-light: color-mix(in srgb, var(--color-brand), white 35%);
   --color-brand-dark: color-mix(in srgb, var(--color-brand), black 30%);
 
-  --color-neutral: #1e3a5f;
+  /* Design manual allows only the faculty color, black, white and their tints/shades */
+  --color-neutral: color-mix(in srgb, black, white 25%);
   --color-neutral-light: color-mix(in srgb, var(--color-neutral), white 35%);
   --color-neutral-dark: color-mix(in srgb, var(--color-neutral), black 30%);
 
@@ -60,9 +61,14 @@
   --color-surface-alt: var(--color-gray-100);
   --color-border: var(--color-gray-300);
 
-  --color-primary: var(--color-neutral);
-  --color-primary-light: var(--color-neutral-light);
+  --color-primary: var(--color-brand-dark);
+  --color-primary-light: var(--color-brand-light);
+  --color-primary-dark: color-mix(in srgb, var(--color-brand), black 50%);
   --color-accent: var(--color-brand);
+
+  /* Links stay neutral so they never read as error red; brand shows in the underline */
+  --color-link: var(--color-text);
+  --color-link-underline: var(--color-brand);
 
   --color-app: var(--color-neutral);
   --color-app-light: color-mix(in srgb, var(--color-app), white 35%);
@@ -79,9 +85,9 @@
   --space-7: 3rem;
   --space-8: 4rem;
 
-  --radius-sm: 0.25rem;
-  --radius-md: 0.5rem;
-  --radius-lg: 1rem;
+  --radius-sm: 0.125rem;
+  --radius-md: 0.25rem;
+  --radius-lg: 0.5rem;
 
   --container: 72rem;
   --container-sm: 40rem;

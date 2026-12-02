@@ -55,13 +55,19 @@
 }
 
 .table-action {
-  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--color-link);
   text-decoration: none;
   white-space: nowrap;
 }
 
 .table-action:hover {
+  color: var(--color-link);
   text-decoration: underline;
+  text-decoration-color: var(--color-link-underline);
+  text-decoration-thickness: 2px;
 }
 
 .table-action--danger {
@@ -70,6 +76,7 @@
 
 .table-action--danger:hover {
   color: var(--color-error);
+  text-decoration-color: var(--color-error);
 }
 
 .table th.orderable > a {

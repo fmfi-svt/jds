@@ -21,7 +21,7 @@
 }
 
 .pagination a {
-  color: var(--color-primary);
+  color: var(--color-link);
   cursor: pointer;
 }
 

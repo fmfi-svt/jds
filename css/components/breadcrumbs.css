@@ -4,7 +4,10 @@
   flex-wrap: wrap;
   gap: var(--space-1);
   font-size: var(--text-sm);
-  margin-bottom: var(--space-4);
+  margin-bottom: var(--space-5);
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-surface-alt);
+  border-radius: var(--radius-sm);
 }
 
 .breadcrumbs a {
@@ -13,8 +16,9 @@
 }
 
 .breadcrumbs a:hover {
-  color: var(--color-primary);
+  color: var(--color-link);
   text-decoration: underline;
+  text-decoration-color: var(--color-link-underline);
 }
 
 .breadcrumbs__separator {

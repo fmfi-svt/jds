@@ -1,7 +1,7 @@
 .hero {
-  background: var(--color-app);
-  color: var(--color-app-text);
-  padding: var(--space-7) 0 var(--space-8);
+  background: var(--color-surface);
+  color: var(--color-text);
+  padding: var(--space-7) 0;
 }
 
 .hero__inner {
@@ -18,10 +18,19 @@
   margin-bottom: var(--space-4);
 }
 
+.hero__title::before {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 4px;
+  margin-bottom: var(--space-4);
+  background: var(--color-brand);
+}
+
 .hero__subtitle {
   font-size: var(--text-lg);
   line-height: var(--leading-relaxed);
-  opacity: 0.85;
+  color: var(--color-text-muted);
   max-width: var(--container-sm);
   margin-bottom: var(--space-6);
 }
@@ -32,13 +41,25 @@
   flex-wrap: wrap;
 }
 
-.hero__actions .btn--primary {
+/* Dark variant on the app color */
+
+.hero--dark {
+  background: var(--color-app);
+  color: var(--color-app-text);
+}
+
+.hero--dark .hero__subtitle {
+  color: inherit;
+  opacity: 0.85;
+}
+
+.hero--dark .hero__actions .btn--primary {
   background-color: var(--color-app-text);
   border-color: var(--color-app-text);
   color: var(--color-app);
 }
 
-.hero__actions .btn--primary:hover {
+.hero--dark .hero__actions .btn--primary:hover {
   background-color: color-mix(
     in srgb,
     var(--color-app-text) 85%,
@@ -47,12 +68,12 @@
   border-color: color-mix(in srgb, var(--color-app-text) 85%, var(--color-app));
 }
 
-.hero__actions .btn--ghost {
+.hero--dark .hero__actions .btn--ghost {
   color: var(--color-app-text);
   border-color: var(--color-app-text);
   background: transparent;
 }
 
-.hero__actions .btn--ghost:hover {
+.hero--dark .hero__actions .btn--ghost:hover {
   background: color-mix(in srgb, var(--color-app-text) 10%, transparent);
 }

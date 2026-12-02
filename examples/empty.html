@@ -13,9 +13,12 @@
   <body>
     <header class="institutional-header">
       <div class="institutional-header__inner">
-        Oficiálna stránka
-        <a href="https://fmph.uniba.sk">
-          Fakulty matematiky, fyziky a informatiky UK
+        <a href="https://fmph.uniba.sk" aria-label="FMFI UK">
+          <img
+            class="institutional-header__logo"
+            src="../assets/fmfi-web.svg"
+            alt="FMFI UK"
+          />
         </a>
       </div>
     </header>
@@ -23,7 +26,7 @@
     <nav class="navbar">
       <div class="navbar__inner">
         <a href="#" class="navbar__brand">
-          <iconify-icon icon="lucide:flask-conical" width="20"></iconify-icon>
+          <iconify-icon icon="lucide:flask-conical"></iconify-icon>
           Používatelia
         </a>
         <button
@@ -31,43 +34,44 @@
           aria-expanded="false"
           aria-controls="main-nav"
         >
-          <iconify-icon
-            icon="lucide:menu"
-            class="navbar__toggle-open icon-lg"
-          ></iconify-icon>
-          <iconify-icon
-            icon="lucide:x"
-            class="navbar__toggle-close icon-lg"
-          ></iconify-icon>
+          <iconify-icon icon="lucide:menu" class="navbar__toggle-open icon-lg"></iconify-icon>
+          <iconify-icon icon="lucide:x" class="navbar__toggle-close icon-lg"></iconify-icon>
         </button>
         <div class="navbar__nav" id="main-nav">
           <a href="#" class="navbar__link navbar__link--active">
-            <iconify-icon
-              icon="lucide:layout-dashboard"
-              width="16"
-            ></iconify-icon>
+            <iconify-icon icon="lucide:layout-dashboard"></iconify-icon>
             Prehľad
           </a>
           <a href="#" class="navbar__link">
-            <iconify-icon
-              icon="lucide:graduation-cap"
-              width="16"
-            ></iconify-icon>
+            <iconify-icon icon="lucide:graduation-cap"></iconify-icon>
             Predmety
           </a>
           <a href="#" class="navbar__link">
-            <iconify-icon icon="lucide:calendar" width="16"></iconify-icon>
+            <iconify-icon icon="lucide:calendar"></iconify-icon>
             Rozvrh
           </a>
           <a href="#" class="navbar__link">
-            <iconify-icon icon="lucide:settings" width="16"></iconify-icon>
+            <iconify-icon icon="lucide:settings"></iconify-icon>
             Nastavenia
           </a>
           <span class="navbar__divider"></span>
           <span class="navbar__text">
-            <iconify-icon icon="lucide:user-circle" width="16"></iconify-icon>
+            <iconify-icon icon="lucide:user-circle"></iconify-icon>
             Jan Novák
           </span>
+          <div class="navbar__lang" role="group" aria-label="Jazyk">
+            <a
+              href="#"
+              class="navbar__lang-link navbar__lang-link--active"
+              hreflang="sk"
+              lang="sk"
+              aria-current="true"
+              >SK</a
+            >
+            <a href="#" class="navbar__lang-link" hreflang="en" lang="en"
+              >EN</a
+            >
+          </div>
         </div>
       </div>
     </nav>

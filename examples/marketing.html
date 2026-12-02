@@ -13,9 +13,12 @@
     <!-- Institutional header -->
     <header class="institutional-header">
       <div class="institutional-header__inner">
-        Oficiálna stránka
-        <a href="https://fmph.uniba.sk">
-          Fakulty matematiky, fyziky a informatiky UK
+        <a href="https://fmph.uniba.sk" aria-label="FMFI UK">
+          <img
+            class="institutional-header__logo"
+            src="../assets/fmfi-web.svg"
+            alt="FMFI UK"
+          />
         </a>
       </div>
     </header>
@@ -29,14 +32,8 @@
           aria-expanded="false"
           aria-controls="main-nav"
         >
-          <iconify-icon
-            icon="lucide:menu"
-            class="navbar__toggle-open icon-lg"
-          ></iconify-icon>
-          <iconify-icon
-            icon="lucide:x"
-            class="navbar__toggle-close icon-lg"
-          ></iconify-icon>
+          <iconify-icon icon="lucide:menu" class="navbar__toggle-open icon-lg"></iconify-icon>
+          <iconify-icon icon="lucide:x" class="navbar__toggle-close icon-lg"></iconify-icon>
         </button>
         <div class="navbar__nav" id="main-nav">
           <a href="#" class="navbar__link navbar__link--active">Domov</a>
@@ -45,6 +42,19 @@
           <a href="#" class="navbar__link">Kontakty</a>
           <span class="navbar__divider"></span>
           <a href="#" class="navbar__link">Prihlásiť sa</a>
+          <div class="navbar__lang" role="group" aria-label="Jazyk">
+            <a
+              href="#"
+              class="navbar__lang-link navbar__lang-link--active"
+              hreflang="sk"
+              lang="sk"
+              aria-current="true"
+              >SK</a
+            >
+            <a href="#" class="navbar__lang-link" hreflang="en" lang="en"
+              >EN</a
+            >
+          </div>
         </div>
       </div>
     </nav>

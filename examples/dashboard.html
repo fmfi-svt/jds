@@ -11,23 +11,13 @@
     <style>
       /* def oklch(0.3462 0.0736 256.04) */
       :root {
-        --color-app: #ca2a23;
+        --color-app: color-mix(in srgb, var(--color-brand), black 45%);
       }
     </style>
   </head>
   <body>
-    <!-- Institutional header -->
-    <header class="institutional-header">
-      <div class="institutional-header__inner">
-        Oficiálna stránka
-        <a href="https://fmph.uniba.sk">
-          Fakulty matematiky, fyziky a informatiky UK
-        </a>
-      </div>
-    </header>
-
     <!-- App navbar -->
-    <nav class="navbar">
+    <nav class="navbar navbar--stripe">
       <div class="navbar__inner">
         <a href="#" class="navbar__brand">Admin Panel</a>
         <button
@@ -35,19 +25,26 @@
           aria-expanded="false"
           aria-controls="main-nav"
         >
-          <iconify-icon
-            icon="lucide:menu"
-            class="navbar__toggle-open icon-lg"
-          ></iconify-icon>
-          <iconify-icon
-            icon="lucide:x"
-            class="navbar__toggle-close icon-lg"
-          ></iconify-icon>
+          <iconify-icon icon="lucide:menu" class="navbar__toggle-open icon-lg"></iconify-icon>
+          <iconify-icon icon="lucide:x" class="navbar__toggle-close icon-lg"></iconify-icon>
         </button>
         <div class="navbar__nav" id="main-nav">
           <span class="navbar__text">Prihlásený: admin@fmph.uniba.sk</span>
           <span class="navbar__divider"></span>
           <a href="#" class="navbar__link">Odhlásiť sa</a>
+          <div class="navbar__lang" role="group" aria-label="Jazyk">
+            <a
+              href="#"
+              class="navbar__lang-link navbar__lang-link--active"
+              hreflang="sk"
+              lang="sk"
+              aria-current="true"
+              >SK</a
+            >
+            <a href="#" class="navbar__lang-link" hreflang="en" lang="en"
+              >EN</a
+            >
+          </div>
         </div>
       </div>
     </nav>
@@ -59,25 +56,19 @@
         <div class="sidebar__section">
           <div class="sidebar__heading">Hlavné</div>
           <a href="#" class="sidebar__link sidebar__link--active"
-            ><iconify-icon
-              icon="lucide:layout-dashboard"
-              width="16"
-            ></iconify-icon>
+            ><iconify-icon icon="lucide:layout-dashboard"></iconify-icon>
             Prehľad</a
           >
           <a href="#" class="sidebar__link"
-            ><iconify-icon icon="lucide:users" width="16"></iconify-icon>
+            ><iconify-icon icon="lucide:users"></iconify-icon>
             Používatelia</a
           >
           <a href="#" class="sidebar__link"
-            ><iconify-icon
-              icon="lucide:graduation-cap"
-              width="16"
-            ></iconify-icon>
+            ><iconify-icon icon="lucide:graduation-cap"></iconify-icon>
             Predmety</a
           >
           <a href="#" class="sidebar__link"
-            ><iconify-icon icon="lucide:calendar" width="16"></iconify-icon>
+            ><iconify-icon icon="lucide:calendar"></iconify-icon>
             Rozvrh hodín</a
           >
         </div>
@@ -85,15 +76,15 @@
         <div class="sidebar__section">
           <div class="sidebar__heading">Správa</div>
           <a href="#" class="sidebar__link"
-            ><iconify-icon icon="lucide:door-open" width="16"></iconify-icon>
+            ><iconify-icon icon="lucide:door-open"></iconify-icon>
             Miestnosti</a
           >
           <a href="#" class="sidebar__link"
-            ><iconify-icon icon="lucide:building-2" width="16"></iconify-icon>
+            ><iconify-icon icon="lucide:building-2"></iconify-icon>
             Katedry</a
           >
           <a href="#" class="sidebar__link"
-            ><iconify-icon icon="lucide:book-open" width="16"></iconify-icon>
+            ><iconify-icon icon="lucide:book-open"></iconify-icon>
             Študijné programy</a
           >
         </div>
@@ -101,15 +92,15 @@
         <div class="sidebar__section">
           <div class="sidebar__heading">Systém</div>
           <a href="#" class="sidebar__link"
-            ><iconify-icon icon="lucide:settings" width="16"></iconify-icon>
+            ><iconify-icon icon="lucide:settings"></iconify-icon>
             Nastavenia</a
           >
           <a href="#" class="sidebar__link"
-            ><iconify-icon icon="lucide:scroll-text" width="16"></iconify-icon>
+            ><iconify-icon icon="lucide:scroll-text"></iconify-icon>
             Logy</a
           >
           <a href="#" class="sidebar__link"
-            ><iconify-icon icon="lucide:life-buoy" width="16"></iconify-icon>
+            ><iconify-icon icon="lucide:life-buoy"></iconify-icon>
             Pomoc</a
           >
         </div>
