@@ -1,6 +1,7 @@
 .institutional-header {
   height: 9rem;
   border-top: 3px solid var(--color-brand);
+  color: white;
   background:
     /* Overlay keeps the white logo readable on any banner photo */
     linear-gradient(
@@ -19,13 +20,46 @@
   align-items: center;
 }
 
+.institutional-header__home {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.institutional-header__home:hover {
+  color: inherit;
+}
+
 .institutional-header__logo {
   display: block;
+  flex-shrink: 0;
+  width: 6rem;
   height: 6rem;
-  max-width: 100%;
-  width: auto;
-  object-fit: contain;
-  object-position: left center;
+}
+
+.institutional-header__titles {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  font-family: var(--font-heading);
+  text-transform: uppercase;
+  min-width: 0;
+}
+
+/* Sizes follow the fmph.uniba.sk header */
+.institutional-header__title {
+  font-size: 1.375rem;
+  font-weight: var(--weight-bold);
+  line-height: 1.75rem;
+}
+
+.institutional-header__subtitle {
+  font-size: var(--text-base);
+  font-weight: var(--weight-medium);
+  line-height: 1.25;
 }
 
 @media (max-width: 48em) {
@@ -33,7 +67,21 @@
     height: 6.5rem;
   }
 
+  .institutional-header__home {
+    gap: var(--space-3);
+  }
+
   .institutional-header__logo {
+    width: 4.5rem;
     height: 4.5rem;
+  }
+
+  .institutional-header__title {
+    font-size: var(--text-base);
+    line-height: 1.25;
+  }
+
+  .institutional-header__subtitle {
+    font-size: var(--text-xs);
   }
 }
